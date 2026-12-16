@@ -1,0 +1,5 @@
+account_id,reviewer_role,review_date,decision,rationale
+U001,Finance Manager,2026-10-08,Retain,Assigned AP duties
+U002,Finance Manager,2026-10-08,Retain,Assigned close duties
+U003,IT Director,2026-10-09,Retain,Approved admin on-call coverage
+U004,Finance Manager,2026-10-08,Retain,Read-only reporting duties

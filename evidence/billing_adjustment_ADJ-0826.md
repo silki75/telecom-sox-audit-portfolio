@@ -1,0 +1,2 @@
+# Synthetic adjustment support — ADJ-0826
+August subscriber billing feed: $12,720,000. August GL balance: $12,700,000. The $20,000 difference is an approved timing item documented by the Revenue Analyst and reviewed by the Controller on September 8, 2026. The delayed batch was posted in September and excluded from September current-month billing reconciliation totals. This is illustrative supporting evidence, not a system-generated ledger or a determination of GAAP revenue recognition.

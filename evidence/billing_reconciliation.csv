@@ -1,0 +1,4 @@
+month,billing_export_usd,gl_posted_usd,approved_timing_adjustment_usd,review_date,reviewer_role,preparer_role,adjustment_reference
+2026-07,12450000,12450000,0,2026-08-07,Controller,Revenue Analyst,Not applicable
+2026-08,12720000,12700000,20000,2026-09-08,Controller,Revenue Analyst,ADJ-0826
+2026-09,12960000,12960000,0,2026-10-08,Controller,Revenue Analyst,Not applicable

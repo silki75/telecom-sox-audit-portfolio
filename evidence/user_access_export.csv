@@ -1,0 +1,5 @@
+account_id,system,role,status,export_date
+U001,Demo ERP,AP Clerk,Active,2026-09-30
+U002,Demo ERP,GL Accountant,Active,2026-09-30
+U003,Demo ERP,ERP Administrator,Active,2026-09-30
+U004,Demo ERP,Finance Viewer,Active,2026-09-30
